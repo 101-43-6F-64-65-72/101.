@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { ArrowUpRightIcon } from "@/components/icons";
+export function SectionHeading({ eyebrow, title, href, linkLabel }: { eyebrow: string; title: string; href: string; linkLabel: string }) { return <div className="col-span-full flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p className="eyebrow">{eyebrow}</p><h2 className="mt-3 text-3xl font-semibold tracking-[-.035em] sm:text-4xl">{title}</h2></div><Link href={href} className="inline-flex items-center gap-1 self-start text-sm font-semibold text-[var(--foreground)] transition-colors hover:text-[var(--accent)] sm:self-auto">{linkLabel} <ArrowUpRightIcon className="h-4 w-4" /></Link></div>; }

@@ -1,0 +1,3 @@
+export const locales = ["en", "id"] as const;
+export type Locale = (typeof locales)[number];
+export const localeContent = { en: { label: "English", homeEyebrow: "101 / developer collective", homeTitle: "We turn curious ideas into useful digital systems.", homeDescription: "A student developer team building thoughtful products, documenting the work, and learning in public." }, id: { label: "Bahasa Indonesia", homeEyebrow: "101 / kolektif developer", homeTitle: "Kami mengubah ide yang ingin tahu menjadi sistem digital yang berguna.", homeDescription: "Tim developer pelajar yang membangun produk dengan pertimbangan matang, mendokumentasikan proses, dan belajar secara terbuka." } } as const;

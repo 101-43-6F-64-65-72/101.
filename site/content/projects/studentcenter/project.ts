@@ -1,0 +1,40 @@
+import type { Project } from "@/content/projects/types";
+export const studentCenter = {
+  slug: "studentcenter",
+  name: "StudentCenter",
+  status: "In development",
+  category: "Education platform",
+  tagline: "The shared operating system for student life.",
+  description: "A focused digital hub that brings academic life, student organizations, campus information, and services into one clear place.",
+  summary: "StudentCenter is Project #1 from 101: a reliable home for the work, information, and moments that shape school life.",
+  featured: true,
+  cover: "/projects/studentcenter/screenshots/modul-beranda.png",
+  team: [],
+  links: {
+    live: { label: "Live project", href: null },
+    repository: { label: "Repository", href: null },
+    documentation: { label: "Explore documentation", href: "/projects/studentcenter/docs" },
+    gallery: { label: "View gallery", href: "/projects/studentcenter/gallery" },
+  },
+  documentation: { available: true, route: "/projects/studentcenter/docs" },
+  gallery: [],
+  seo: { title: "StudentCenter", description: "An education platform unifying student information, services, and participation." },
+  stack: ["Next.js 16", "React 19", "Tailwind CSS", "ASP.NET Core 9", "PostgreSQL"],
+  overview: [
+    { label: "What it is", value: "A unified student information and service platform." },
+    { label: "Problem", value: "Important student workflows are often scattered across disconnected channels." },
+    { label: "For", value: "Students, OSIS, school staff, and the wider school community." },
+    { label: "Value", value: "Clearer access to information, participation, and everyday services." },
+  ],
+  features: ["Academic", "Mading", "Pemilos", "OSIS", "Proposal", "Chat", "Notifications", "Facilities"],
+  technologies: ["Next.js 16", "React 19", "Tailwind CSS", "ASP.NET Core 9", "C#", "EF Core 9", "PostgreSQL", "Supabase", "Cloudinary", "JWT", "Vercel", "Render"],
+  technicalHighlights: ["JWT + 4-role access control", "Clean Architecture (4 layers)", "React Query caching", "Axios interceptors", "EF Core persistence (48 tables)", "PostgreSQL relational model", "Cloudinary image storage", "Supabase PDF storage"],
+  workflows: [
+    ["Login", "JWT", "Authorized API"],
+    ["Student voting", "FSM Validation", "Vote", "Result"],
+    ["Upload image", "API", "Cloudinary"],
+    ["Upload PDF", "API", "Supabase Storage"],
+  ],
+  metrics: ["4 RBAC user roles", "4 backend layers", "48 verified database tables", "38 documented REST API endpoints", "Static portfolio delivery"],
+} as const satisfies Project;
+

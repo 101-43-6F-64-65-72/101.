@@ -1,0 +1,10 @@
+import type { SVGProps } from "react";
+type IconProps = SVGProps<SVGSVGElement>;
+const base = "h-5 w-5 shrink-0";
+export function ArrowUpRightIcon({ className = "", ...props }: IconProps) { return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={`${base} ${className}`} {...props}><path d="M7 17 17 7M8 7h9v9" /></svg>; }
+export function SearchIcon({ className = "", ...props }: IconProps) { return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={`${base} ${className}`} {...props}><circle cx="11" cy="11" r="6" /><path d="m16 16 4 4" /></svg>; }
+export function CodeBracketIcon({ className = "", ...props }: IconProps) { return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={`${base} ${className}`} {...props}><path d="m8 9-3 3 3 3M16 9l3 3-3 3M14 5l-4 14" /></svg>; }
+export function SunIcon({ className = "", ...props }: IconProps) { return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={`${base} ${className}`} {...props}><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></svg>; }
+export function MoonIcon({ className = "", ...props }: IconProps) { return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={`${base} ${className}`} {...props}><path d="M20.5 14.1A8.5 8.5 0 0 1 9.9 3.5 8.5 8.5 0 1 0 20.5 14.1Z" /></svg>; }
+export function MenuIcon({ className = "", ...props }: IconProps) { return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={`${base} ${className}`} {...props}><path d="M4 7h16M4 12h16M4 17h16" /></svg>; }
+export function CloseIcon({ className = "", ...props }: IconProps) { return <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" className={`${base} ${className}`} {...props}><path d="m6 6 12 12M18 6 6 18" /></svg>; }

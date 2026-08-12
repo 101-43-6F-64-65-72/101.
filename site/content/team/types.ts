@@ -1,0 +1,1 @@
+export type TeamMember = { name: string; slug: string; role: "Team Leader" | "Frontend Engineer" | "Backend Engineer" | "UI/UX" | "QA Engineer" | "AI Provider"; school: string; photo: string | null; bio: string; skills: string[]; socialLinks: { label: string; href: string | null }[]; projects: string[]; featured: boolean };
